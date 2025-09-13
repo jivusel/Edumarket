@@ -12,4 +12,7 @@ class clientes extends Model
     public function persona(){
         return $this->belongsTo(persona::class);
 }
+public function ventas(){
+        return $this->hasmany(venta::class);
+}
 }

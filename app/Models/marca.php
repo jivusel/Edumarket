@@ -7,5 +7,12 @@ use Illuminate\Database\Eloquent\Model;
 
 class marca extends Model
 {
-    //
+    use hasfactory;
+    
+    public function productos(){
+        return $this->hasmany(producto::class);
+    }
+     public function caracteristica(){
+        return $this->hasOne(caracteristica::class);
+}
 }

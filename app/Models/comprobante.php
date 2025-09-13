@@ -14,8 +14,8 @@ class comprobante extends Model
 
 }
     
-public function comprobante(){
-        return $this->belongsTo(comprobante::class);
+public function ventas(){
+        return $this->hasmany(ventas::class);
 
 }
 }
